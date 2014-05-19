@@ -7,12 +7,8 @@
 ### ツール工房＠土曜日20140517
 
 **プレゼンテーション**
-- アップルVPP支援サービスを作ってみました（臼谷）
-- rails new の仕組みについて（臼谷）
-- ThinReports の概要と導入効果（荻）
 
 **ワークショップ**
-- Rails ベースの CMS を調べてみよう（希望者）
 
 予備
 - Fluentd を知っておこー
@@ -24,4 +20,4 @@
 - Active Support Core Extensions を読もう
 
 過去
-[ツール工房＠土曜日20140517](https://github.com/studio-tgl/sandbox/wiki/ツール工房＠土曜日20140517)
+- [ツール工房＠土曜日20140517](https://github.com/studio-tgl/sandbox/wiki/ツール工房＠土曜日20140517)
