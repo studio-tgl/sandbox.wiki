@@ -15,6 +15,7 @@
 - Rails ベースの CMS を調べてみよう（希望者）
 
 予備
+- Fluentd を知っておこー
 - Docker な仮想環境の作り方
 - SkyWay で WebRTC を試す
 - ECプラットフォーム Spree を調べてみる
