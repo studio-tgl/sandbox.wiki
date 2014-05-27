@@ -7,6 +7,7 @@
 ### ツール工房＠土曜日20140517
 
 **プレゼンテーション**
+- [Ruby On Rails Security Guideの訳](http://www.flatz.jp/archives/1942)
 
 **ワークショップ**
 
