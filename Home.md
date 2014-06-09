@@ -10,6 +10,7 @@
 - [Ruby On Rails Security Guideの訳](http://www.flatz.jp/archives/1942)
 
 **ワークショップ**
+- BigQuery を試してみよう
 
 予備
 - Fluentd を知っておこー
