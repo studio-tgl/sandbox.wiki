@@ -7,10 +7,11 @@
 ### ツール工房＠土曜日20140517
 
 **プレゼンテーション**
-- [Ruby On Rails Security Guideの訳](http://www.flatz.jp/archives/1942)
+- ActiveRecord::Enum 対応のマイグレーション
 
 **ワークショップ**
 - BigQuery を試してみよう
+- Swift + Playground で遊んでみる
 
 予備
 - Fluentd を知っておこー
