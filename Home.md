@@ -7,6 +7,7 @@
 ### ツール工房＠土曜日20140517
 
 **プレゼンテーション**
+- Docker on Google Compute Engine
 - Chef で Redmine を自動構築
 - ActiveRecord::Enum 対応のマイグレーション
 
